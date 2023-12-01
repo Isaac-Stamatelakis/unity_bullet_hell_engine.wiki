@@ -1,20 +1,19 @@
-Welcome to the unity_bullet_hell_engine wiki!
+Welcome to the Unity Bullet Hell Engine Wiki!
 
-This is a bullet hell engine for unity.
+This is a bullet hell engine for Unity.
 
-## Features
-### Player movement:
-- Player movement by attaching to rings and lines
-- Player free movement (todo)
+##Features
+###Player Movement:
+- Player movement is achieved by attaching to rings and lines.
+- Player free movement (TODO).
+###Improved Performance:
+- Projectile spawners and projectile object creations are queued in an instantiation schedule. Developers can set the maximum instantiations per tick and - maximum destructions per tick (default is 2 for both).
+- Custom collision detection (TODO). This feature doesn't use Unity colliders and rigidbodies to enhance performance.
+###Level Development:
+- Levels can be customized by adding game objects with different action components to the level controller. It utilizes Unity's serialized fields for - easy customization.
+- Supports spawn actions, dialogue actions (TODO), background change actions (TODO), and object movement actions (TODO).
+- Projectiles and spawners are added as prefabs within Resources/Prefabs and can be selected to spawn through a spawn action.
 
-### Improved performance:
-- Projectile spawners and projectile object creations are queued in an instantiation schedule. Developer can set max instanatiatons per tick and max destructions per tick (default is 2 for both). 
-- Custom collision detection (todo). Doesn't using unity colliders and rigidbodies to improve performance
-
-### Level development:
-- Levels can be customized by adding gameobjects with different action components to the level controller. Uses Unity serizalied fields for easy customization. 
-- Supports spawn actions, dialogue actions (todo), background change action (todo), object movement action (todo)
-- Projectiles and spawners are added as prefabs within resources/prefabs and can be selected to spawn through a spawn action
 
 
 
