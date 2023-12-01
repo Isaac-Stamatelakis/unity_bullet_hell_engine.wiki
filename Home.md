@@ -9,4 +9,7 @@ This is a bullet hell engine for unity.
 
 ### Improved performance:
 - Projectile spawners and projectile object creations are queued in an instantiation schedule. Developer can set max instanatiatons per tick and max destructions per tick (default is 2 for both). 
+- Custom collision detection (todo). Doesn't using unity colliders and rigidbodies to improve performance
+
+
 
