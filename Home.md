@@ -13,6 +13,11 @@
 - Supports spawn actions, dialogue actions (TODO), background change actions (TODO), and object movement actions (TODO).
 - Projectiles and spawners are added as prefabs within Resources/Prefabs and can be selected to spawn through a spawn action.
 
+### Projectiles:
+- Translational movement: moves projectile in a straight line with given speed and acceleration
+- Rotatiational movement: projectile rotates around select object
+- Functional movement: supports cos, sin, ax+b, can be piecewise (TODO)
+
 
 
 
