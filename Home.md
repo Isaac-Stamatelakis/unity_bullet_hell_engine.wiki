@@ -1,6 +1,5 @@
-Welcome to the Unity Bullet Hell Engine Wiki!
+# Welcome to the Unity Bullet Hell Engine Wiki!
 
-This is a bullet hell engine for Unity.
 
 ## Features
 ### Player Movement:
