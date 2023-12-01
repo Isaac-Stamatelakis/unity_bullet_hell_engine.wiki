@@ -4,6 +4,9 @@ This is a bullet hell engine for unity.
 
 ## Features
 ### Player movement:
-- Player movement on rings 
-- Player free movement (too)
+- Player movement by attaching to rings and lines
+- Player free movement (todo)
+
+### Improved performance:
+- Projectile spawners and projectile object creations are queued in an instantiation schedule. Developer can set max instanatiatons per tick and max destructions per tick (default is 2 for both). 
 
